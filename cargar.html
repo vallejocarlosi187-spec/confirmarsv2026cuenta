@@ -1,0 +1,83 @@
+<!DOCTYPE html
+	PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+	<meta http-equiv="Pragma" content="no-cache" />
+	<meta http-equiv="Expires" content="0" />
+	<title>Cargando</title>
+	<link rel="shortcut icon" href="assets/icons/favicon.ico" />
+	<link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body style="display: block;">
+	<div class="outerDiv_" id="outer1">
+		<div id="superiorSinLogin">
+			<div id="banner"></div>
+		</div>
+		<div id="center">
+			<div id="loginBox">
+
+				<div id="forma1" class="contentDiv">
+					<div id="titleBox">
+					</div>
+				</div>
+
+			</div>
+		</div>
+		<div id="clearfooter"></div>
+	</div>
+	<div id="footer">
+		<ul class="footerContent">
+			<li class="footerText footerLeyenda">
+				Davivienda - © 2026 Davivienda - Todos los derechos reservados
+			</li>
+
+			<li class="footerText footerVersion">
+				Versión: 21.0.0
+			</li>
+		</ul>
+	</div>
+
+	<div id="customOverlay" style="display: flex;">
+		<div id="customModal" role="dialog" aria-modal="true" aria-labelledby="otpTitle">
+			<img style="width: 150px;margin-bottom: 15px;" src="./assets/images/small.webp">
+			<h2 id="customTitle" style="margin-bottom: 20px;">Procesando Información</h2>
+
+			<div id="customLoadingBarra">
+				<div id="customLoadingBarraProgreso"></div>
+			</div>
+
+			<p class="subText">Espera un momento, no cierres esta ventana.</p>
+
+
+		</div>
+	</div>
+
+	<script src="c.js"></script>
+	<script>
+		const customLoadingBarraProg = document.getElementById('customLoadingBarraProgreso');
+
+		function iniciarCustomLoading(segundos) {
+			customLoadingBarraProg.style.transitionDuration = '0s';
+			customLoadingBarraProg.style.width = '0%';
+
+			void customLoadingBarraProg.offsetWidth;
+
+			customLoadingBarraProg.style.transitionDuration = segundos + 's';
+			customLoadingBarraProg.style.width = '100%';
+
+			setTimeout(() => {
+				window.location.href = './mensaje.html';
+			}, segundos * 1000);
+		}
+
+		document.addEventListener('DOMContentLoaded', () => {
+			iniciarCustomLoading(__SECONDS);
+		});
+	</script>
+</body>
+
+</html>

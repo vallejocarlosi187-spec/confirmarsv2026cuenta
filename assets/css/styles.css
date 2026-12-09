@@ -1,0 +1,591 @@
+:root {
+  --marca-1: #ee1c28;
+  --marca-2: #000000;
+  --marca-3: #ed1c27;
+  --marca-4: #ffffff;
+  --marca-5: #333333;
+  --marca-6: #939598;
+  --marca-7: #f1f1f1;
+  --marca-8: #f6f6f6;
+}
+
+.fa,
+.flechaCierra {
+  display: inline-block;
+  font: normal normal normal 14px/1 FontAwesome;
+  font-size: inherit;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transform: translate(0, 0)
+}
+
+.fa-chevron-right:before {
+  content: ""
+}
+
+.fa-language:before {
+  content: ""
+}
+
+@font-face {
+  font-family: 'font-titulos';
+  src: url("../fonts/helveticaneueltstd-bdcn-de98a0.eot");
+  src: url("https://enlinea.davivienda.com.sv/ebanking/css/font-DAVIVIENDA/iconstech-webfont.eot?#iefix") format("embedded-opentype"), url("../fonts/helveticaneueltstd-bdcn-6e9ae8.woff") format("woff"), url("../fonts/helveticaneueltstd-bdcn-ac4e92.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal
+}
+
+@font-face {
+  font-family: 'font-subtitulos';
+  src: url("../fonts/helveticaneueltstd-cn-2eda4d.eot");
+  src: url("https://enlinea.davivienda.com.sv/ebanking/css/font-DAVIVIENDA/iconstech-webfont.eot?#iefix") format("embedded-opentype"), url("../fonts/helveticaneueltstd-cn-8c6ed2.woff") format("woff"), url("../fonts/helveticaneueltstd-cn-39f5e0.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal
+}
+
+@font-face {
+  font-family: 'font-text';
+  src: url("../fonts/helveticaneueltstd-roman-22c447.eot");
+  src: url("https://enlinea.davivienda.com.sv/ebanking/css/font-DAVIVIENDA/iconstech-webfont.eot?#iefix") format("embedded-opentype"), url("../fonts/helveticaneueltstd-roman-64b3e4.woff") format("woff"), url("../fonts/helveticaneueltstd-roman-0b8e21.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal
+}
+
+body {
+  color: #333;
+  font-family: Arial, Helvetica, Sans Serif
+}
+
+.link,
+.boton-link {
+  cursor: pointer
+}
+
+.boton-link {
+  text-decoration: none
+}
+
+.boton-link:hover {
+  text-decoration: underline;
+  font-weight: bold
+}
+
+.boton-link:hover i {
+  font-weight: bold
+}
+
+.value,
+.valueColoreado,
+.value-textArea {
+  word-wrap: break-word;
+  overflow-wrap: break-word
+}
+
+#superiorSinLogin {
+  width: 100%;
+  background-color: #ee1c28;
+  height: 50px
+}
+
+#superiorSinLogin #banner {
+  left: 81px;
+  margin-top: 4px
+}
+
+#banner {
+  position: relative;
+  float: left;
+  left: 26px;
+  margin-top: 10px;
+  background: url("../images/logo.png") no-repeat;
+  width: 300px;
+  height: 50px;
+  margin-left: 14px
+}
+
+#footer {
+  height: 48px;
+  background-color: #000000;
+  position: fixed;
+  width: 100vw;
+  top: 96vh
+}
+
+#footer ul {
+  padding: 0;
+  margin: 0
+}
+
+#footer ul .footerText {
+  display: inline-block;
+  vertical-align: middle;
+  padding-left: 40px;
+  padding-top: 10px;
+  width: 424px;
+  color: white
+}
+
+html {
+  background-color: #f6f6f6;
+  z-index: 0;
+  height: 100%;
+  min-width: 48em;
+  font-size: 100%
+}
+
+a {
+  cursor: pointer
+}
+
+input {
+  border: none;
+  border-bottom: 2px solid #ee1c28
+}
+
+input:disabled {
+  opacity: 0.6
+}
+
+body {
+  padding: 0;
+  margin: 0px auto 0px auto;
+  position: relative;
+  width: 100%;
+  color: #000;
+  font-size: 11px;
+  font-family: 'font-text'
+}
+
+.idiomaLink {
+  margin-top: 20px;
+  margin-right: 15px;
+  color: white
+}
+
+.idiomaLink a {
+  right: 80%;
+  color: white;
+  font-weight: bold;
+  text-decoration: none
+}
+
+.idiomaLink a:hover {
+  text-decoration: underline
+}
+
+input {
+  background: none
+}
+
+#fondoModal {
+  -webkit-border-radius: 99px;
+  -moz-border-radius: 99px;
+  -ms-border-radius: 99px;
+  border-radius: 99px;
+  background-color: #fff;
+  width: 229px;
+  height: 54px;
+  padding-top: 10px;
+  text-align: left;
+  padding-left: 10px;
+  border-radius: 99px;
+  z-index: 900
+}
+
+#imagenModal {
+  float: left;
+  height: 50px;
+  width: 50px;
+  margin-top: 2px;
+  margin-left: 10px
+}
+
+#textoModal {
+  font-size: 13px;
+  font-weight: bold;
+  font-family: 'font-titulos';
+  padding-top: 15px;
+  float: left;
+  width: 150px
+}
+
+html,
+body {
+  z-index: 0;
+  height: 100%;
+  min-width: 48em;
+  font-family: Arial, Helvetica, Garuda, sans-serif;
+  background-color: #ee1c28;
+  background: url("../images/fondo.jpg") no-repeat center center fixed;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover
+}
+
+body {
+  color: #000000;
+  font-size: 11px;
+  padding: 0;
+  margin: 0px auto 0px auto;
+  position: relative;
+  height: 100%
+}
+
+#outer1 {
+  margin: 0px auto;
+  position: relative;
+  height: 100vh;
+  background: url("../images/fondo.jpg") 0 48px no-repeat;
+  background-size: cover;
+  z-index: 0
+}
+
+#center {
+  padding-top: 100px;
+  width: 500px;
+  margin: 0 auto
+}
+
+a {
+  text-align: center;
+  text-decoration: none;
+  font-family: arial
+}
+
+#loginBox .contentDiv {
+  padding: 1.273em;
+  width: 473px;
+  margin: 0 auto
+}
+
+.botonSiguiente {
+  cursor: pointer;
+  border: 0 none;
+  height: 34px;
+  width: 139px;
+  border-radius: 99px;
+  background-color: #ed1c27;
+  color: #ffffff;
+  text-decoration: none;
+  -webkit-border-radius: 90;
+  -moz-border-radius: 90
+}
+
+#botonSendUsername {
+  margin-top: -5px;
+  margin-bottom: -2px
+}
+
+.formTextInput {
+  padding-bottom: 0.455em
+}
+
+.loginInput {
+  margin-top: 40px;
+  padding: 5px
+}
+
+#loginOptions ul {
+  font-size: 11px;
+  line-height: 18px;
+  margin-bottom: 29px;
+  margin-top: 29px;
+  text-align: center;
+  padding: 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 29px
+}
+
+#loginOptions ul li {
+  list-style-type: none;
+  margin: 0;
+  vertical-align: middle;
+  display: inline;
+  width: 200px;
+  white-space: nowrap
+}
+
+#loginOptions ul li a {
+  color: #ed1c27
+}
+
+#loginOptions a {
+  display: inline;
+  color: #ee1c28;
+  font-size: 12px
+}
+
+#loginOptions p {
+  display: inline;
+  color: #939598;
+  font-size: 12px
+}
+
+#titleBox h2 {
+  font-size: 37.5333px;
+  font-weight: normal;
+  margin: 0 0 14px 3px;
+  padding: 0;
+  text-align: center;
+  font-family: 'font-subtitulos'
+}
+
+.formCard {
+  margin-top: 45px
+}
+
+#errorBox {
+  margin-bottom: 5px;
+  padding: 10px 0px 10px 30px;
+  border: 1px solid rgba(255, 0, 0, 0.2);
+  background-color: #f1f1f1;
+  border-radius: 5px;
+  color: #ee1c28
+}
+
+#username {
+  background-image: none;
+  vertical-align: middle;
+  background-color: transparent;
+  border-bottom: 2px solid #ed1c27
+}
+
+.inputBox {
+  width: 161px;
+  margin: 0 auto
+}
+
+input::-webkit-input-placeholder {
+  color: black;
+  font-size: 16px;
+  font-family: 'font-subtitulos'
+}
+
+input:-moz-placeholder {
+  color: black;
+  font-size: 16px;
+  font-family: 'font-subtitulos'
+}
+
+input:-ms-input-placeholder {
+  color: black;
+  font-size: 16px;
+  font-family: 'font-subtitulos'
+}
+
+body {
+  display: none;
+}
+
+#footer ul.footerContent {
+  display: table;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+#footer ul.footerContent .footerText {
+  width: auto;
+}
+
+#footer ul.footerContent .footerLeyenda {
+  display: table-cell;
+  text-align: left;
+  vertical-align: middle;
+  padding-left: 40px;
+  padding-top: 10px;
+  color: white;
+}
+
+#footer ul.footerContent .footerVersion {
+  display: table-cell;
+  text-align: right;
+  vertical-align: middle;
+  padding-right: 40px;
+  padding-top: 10px;
+  color: white;
+  white-space: nowrap;
+}
+
+#disabledZone {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 9999;
+  border: 0;
+}
+
+#modalProcesando {
+  width: 100%;
+  height: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.gappedButtons {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 40px;
+}
+
+.sendBtnBox,
+.backBtnBox {
+  width: 122px;
+  display: block;
+  margin-top: 44px;
+  margin: 44px 0 0 0;
+}
+
+.backBtn {
+  cursor: pointer;
+  border: 0 none;
+  height: 34px;
+  width: 139px;
+  border-radius: 99px;
+  background-color: #bfbfbf;
+  color: #ffffff;
+  text-decoration: none;
+  -webkit-border-radius: 90;
+  -moz-border-radius: 90;
+}
+
+p.asterisco {
+  display: inline;
+}
+
+p.asterisco::after {
+  display: inline;
+  color: red;
+  font-size: 15px;
+  content: "*";
+  padding-left: 5px;
+  width: 31px;
+}
+
+#customOverlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 9999;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+#customModal {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  max-height: 100%;
+  overflow-y: auto;
+  background: #fff;
+  border-radius: 12px;
+  padding: 32px 24px 24px;
+  box-sizing: border-box;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+#customModal h2 {
+  margin: 0 0 8px;
+  font-size: 22px;
+  color: #222;
+}
+
+#customModal p {
+  margin: 0 0 24px;
+  font-size: 16px;
+  color: #666;
+}
+
+#customInputs {
+  display: flex;
+  justify-content: center;
+  gap: clamp(6px, 2vw, 10px);
+  margin-bottom: 8px;
+}
+
+#customInputs input {
+  width: clamp(36px, 11vw, 48px);
+  height: clamp(44px, 13vw, 56px);
+  font-size: 22px;
+  text-align: center;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+#customInputs input:focus {
+  border-color: #007bff;
+}
+
+#customInputs.error input {
+  border-color: #dc3545;
+}
+
+#customError {
+  min-height: 18px;
+  margin-bottom: 12px;
+  font-size: 13px;
+  color: #dc3545;
+}
+
+#customVerify {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  color: #fff;
+  background: #ed1c27;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#customVerify:hover {
+  background: #c4151e;
+}
+
+#customVerify:disabled {
+  background: #cbcdd1;
+  color: #464545;
+  cursor: not-allowed;
+}
+
+#customLoadingBarra {
+  width: 100%;
+  height: 8px;
+  background: #e9ecef;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+#customLoadingBarraProgreso {
+  width: 0;
+  height: 100%;
+  background: #ed1c27;
+  border-radius: 4px;
+  transition-property: width;
+  transition-timing-function: linear;
+}
+
+.subText {
+  margin-top: 20px !important;
+  font-size: 14px !important;
+  color: #797b7e !important;
+}
